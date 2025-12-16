@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zamosc22.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+     Text="Spacer po Zamościu"
+     FontSize="28"
+     HorizontalOptions="Center"
+     VerticalOptions="Center"
+     />
+
+            <Image
+     Source="planty.png"
+     HeightRequest="185"
+     Aspect="AspectFit"
+     SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+
+
+            <Label
+     Text="Liczba polubien: 0 "
+    x:Name="CounterBtn"
+     HorizontalOptions="End"
+     />
+
+            <Label
+     Text="112431414141241241241242414124241444141414141241244112"
+     FontSize="18"
+     HorizontalOptions="Center"
+     VerticalOptions="Center"
+     />
+            <Label
+   Text="112431414141241241241242414124241444141414141241244112"
+   FontSize="18"
+   HorizontalOptions="Center"
+   VerticalOptions="Center"
+   />
+            <Label
+ Text="112431414141241241241242414124241444141414141241244112"
+  FontSize="18"
+ HorizontalOptions="Center"
+  VerticalOptions="Center"
+ />
+
+
+            <Button
+     
+     Text="Lubie to" 
+     SemanticProperties.Hint="Counts the number of times you click"
+     Clicked="OnCounterClicked"
+     HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
